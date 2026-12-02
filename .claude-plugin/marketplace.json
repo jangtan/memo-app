@@ -1,0 +1,12 @@
+{
+  "name": "jangtan-plugins",
+  "owner": { "name": "jangtan" },
+  "plugins": [
+    {
+      "name": "natural-writing",
+      "source": "./plugins/natural-writing",
+      "description": "AI가 쓴 티가 나지 않게 한국어·영어 글을 쓰고 고치는 스킬",
+      "version": "1.0.0"
+    }
+  ]
+}
